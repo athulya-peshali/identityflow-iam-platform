@@ -15,31 +15,31 @@ In modern enterprise IT and cybersecurity governance, an IAM platform must answe
 ## ✨ Key Features & Highlights
 
 ### 🎨 Frosted-Glass Neumorphic Design System
-* **Modern UI Tokens**: Built using custom CSS variables for brand colors (Teal `#147F87`, Success `#12B76A`, Warning `#DC6803`, Danger `#D92D20`), radius tokens, and soft shadows.
-* **Glassmorphism Layout Shell**: `backdrop-blur` card components (`rgba(255, 255, 255, 0.62)`) over a fixed diagonal teal-to-lavender gradient.
-* **Typography**: Precision typography utilizing **Plus Jakarta Sans** for UI hierarchy and **JetBrains Mono** for developer logs.
+- **Modern UI Tokens**: Built using custom CSS variables for brand colors (Teal `#147F87`, Success `#12B76A`, Warning `#DC6803`, Danger `#D92D20`), radius tokens, and soft shadows.
+- **Glassmorphism Layout Shell**: `backdrop-blur` card components (`rgba(255, 255, 255, 0.62)`) over a fixed diagonal teal-to-lavender gradient.
+- **Typography**: Precision typography utilizing **Plus Jakarta Sans** for UI hierarchy and **JetBrains Mono** for developer logs.
 
 ### 📊 Lifecycle Analytics & Metrics
-* **4-Card KPI Suite**: Active Identities, Pending Provisioning, Failed Events, and MFA Coverage with custom 8-point variation sparklines and visual progress indicators.
-* **Interactive JML Chart**: Six-month, 12-month, and YTD bar chart visualizations of Joiners, Movers, and Leavers powered by `recharts` with interactive legend toggles and custom glass tooltips.
+- **4-Card KPI Suite**: Active Identities, Pending Provisioning, Failed Events, and MFA Coverage with custom 8-point variation sparklines and visual progress indicators.
+- **Interactive JML Chart**: Six-month, 12-month, and YTD bar chart visualizations of Joiners, Movers, and Leavers powered by `recharts` with interactive legend toggles and custom glass tooltips.
 
 ### ⚡ Automated Provisioning & Revocation Workflow
-* **HR Lifecycle Triggers**: Simulation controls for single-click employee onboarding and access revocation.
-* **Revocation Safety**: Destructive action confirmation modal with focus trapping (`Escape` to dismiss) and multi-system target flags.
-* **Toast Notifications**: Automatic success and error feedback alerts.
+- **HR Lifecycle Triggers**: Simulation controls for single-click employee onboarding and access revocation.
+- **Revocation Safety**: Destructive action confirmation modal with focus trapping (`Escape` to dismiss) and multi-system target flags.
+- **Toast Notifications**: Automatic success and error feedback alerts.
 
 ### 🛡️ Security Alerts & Audit Compliance
-* **Identity Risk Panel**: Real-time detection of high-risk security states:
-  * *Orphaned Accounts* (former employees with lingering active logins).
-  * *Dormant Accounts* (accounts inactive for 90+ days).
-  * *Privileged Accounts* (administrator-level access reviews).
-* **Provisioning Queue**: Live job execution queue with one-click **Retry** triggers for failed automated actions.
-* **Real-time Webhook Audit Stream**: Live terminal-style logging window with event color tags (`HIRED`, `EMAIL`, `REVOKED`, `WARNING`) and one-click **CSV Evidence Export**.
+- **Identity Risk Panel**: Real-time detection of high-risk security states:
+  - *Orphaned Accounts* (former employees with lingering active logins).
+  - *Dormant Accounts* (accounts inactive for 90+ days).
+  - *Privileged Accounts* (administrator-level access reviews).
+- **Provisioning Queue**: Live job execution queue with one-click **Retry** triggers for failed automated actions.
+- **Real-time Webhook Audit Stream**: Live terminal-style logging window with event color tags (`HIRED`, `EMAIL`, `REVOKED`, `WARNING`) and one-click **CSV Evidence Export**.
 
 ### ⌨️ UX & Accessibility Polish
-* **Command Palette (`Ctrl + K`)**: Keyboard shortcut listener for instant search bar focusing.
-* **User & Notification Dropdowns**: Interactive menu overlays on the top-bar avatar and notification bell.
-* **Accessible & Inclusive**: High text contrast ratios, focus-visible outlines, and support for `prefers-reduced-motion`.
+- **Command Palette (`Ctrl + K`)**: Keyboard shortcut listener for instant search bar focusing.
+- **User & Notification Dropdowns**: Interactive menu overlays on the top-bar avatar and notification bell.
+- **Accessible & Inclusive**: High text contrast ratios, focus-visible outlines, and support for `prefers-reduced-motion`.
 
 ---
 
@@ -61,32 +61,38 @@ In modern enterprise IT and cybersecurity governance, an IAM platform must answe
 
 ```text
 identityflow-iam-platform/
-├── server.js                   # Express API server & HR webhook handlers
-├── controllers/                # Backend logic for provisioning & revocation
+├── server.js                           # Express API server & HR webhook handlers
+├── controllers/                        # Backend logic for provisioning & revocation
 │   ├── provisioning.js
 │   └── revocation.js
-├── services/                   # Email & notification dispatch services
+├── services/                           # Email & notification dispatch services
 │   └── emailjs.js
-├── client/                     # React Frontend (Vite)
-│   ├── index.html              # HTML shell & SVG shield favicon
-│   ├── package.json            # Client dependencies (Lucide, Recharts)
+├── client/                             # React Frontend (Vite)
+│   ├── index.html                      # HTML shell & SVG shield favicon
+│   ├── package.json                    # Client dependencies (Lucide, Recharts)
 │   └── src/
-│       ├── index.css           # Global CSS tokens, fonts, & glass utilities
-│       ├── App.jsx             # Main dashboard grid layout & state manager
-│       ├── components/
-│       │   ├── Logo.jsx        # SVG shield emblem & brand wordmark
-│       │   ├── Sidebar.jsx     # 248px fixed glass navigation sidebar
-│       │   ├── Header.jsx      # Sticky top-bar, search & dropdown menus
-│       │   ├── KpiCard.jsx     # Metric cards with sparklines & progress
-│       │   ├── JmlChart.jsx    # Joiner/Mover/Leaver analytics chart
-│       │   ├── TriggerPanel.jsx# HR event triggers & target system selector
-│       │   ├── ConfirmModal.jsx# Revocation confirmation dialog
-│       │   ├── Toast.jsx       # Alert notifications system
-│       │   ├── ProvisioningQueue.jsx # System action status table & retry
-│       │   ├── SecurityAlerts.jsx    # Identity risk summary rows
-│       │   ├── AuditLog.jsx    # Terminal log feed & CSV exporter
-│       │   └── Skeleton.jsx    # Loading state shimmer placeholders
-└── 01_Business_Analysis/       # BA artifacts, use cases & RTM requirements
+│       ├── index.css                   # Global CSS tokens, fonts, & glass utilities
+│       ├── App.jsx                     # Main dashboard grid layout & state manager
+│       └── components/
+│           ├── Logo.jsx                # SVG shield emblem & brand wordmark
+│           ├── Sidebar.jsx             # 248px fixed glass navigation sidebar
+│           ├── Header.jsx              # Sticky top-bar, search & dropdown menus
+│           ├── KpiCard.jsx             # Metric cards with sparklines & progress
+│           ├── JmlChart.jsx            # Joiner/Mover/Leaver analytics chart
+│           ├── TriggerPanel.jsx        # HR event triggers & target system selector
+│           ├── ConfirmModal.jsx        # Revocation confirmation dialog
+│           ├── Toast.jsx               # Alert notifications system
+│           ├── ProvisioningQueue.jsx   # System action status table & retry
+│           ├── SecurityAlerts.jsx      # Identity risk summary rows
+│           ├── AuditLog.jsx            # Terminal log feed & CSV exporter
+│           └── Skeleton.jsx            # Loading state shimmer placeholders
+├── 01_Business_Analysis/               # BA artifacts, use cases & RTM requirements
+├── 02_Project_Management/              # Jira Agile execution, retrospectives & evidence
+│   ├── JIRA_AGILE_EXECUTION.md
+│   ├── Project_Closure_and_Retrospective.md
+│   └── images/
+├── 03_Systems_Design/                  # API & data specifications
+└── RELEASE_NOTES.md                    # Official v1.0.0 Jira release notes
 ```
 
 ---
@@ -94,14 +100,14 @@ identityflow-iam-platform/
 ## 🚀 Getting Started
 
 ### Prerequisites
-* **Node.js**: `v18.0.0` or higher
-* **npm**: `v9.0.0` or higher
+- **Node.js**: `v18.0.0` or higher
+- **npm**: `v9.0.0` or higher
 
 ### Installation & Local Setup
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/athulya-peshali/identityflow-iam-platform.git
+   git clone [https://github.com/athulya-peshali/identityflow-iam-platform.git](https://github.com/athulya-peshali/identityflow-iam-platform.git)
    cd identityflow-iam-platform
    ```
 
@@ -134,10 +140,22 @@ identityflow-iam-platform/
 
 ## 📋 Business Analyst User Stories
 
-* **As an IT Administrator**, I want to receive instant confirmation modals when revoking access, so that I do not accidentally delete employee accounts across production systems.
-* **As an Information Security Officer**, I want to view orphaned and dormant account alerts in a centralized dashboard, so that I can eliminate unauthorized access points before an audit.
-* **As a Compliance Auditor**, I want to export real-time webhook logs to CSV format, so that I have tangible evidence of timely access removal for SOC 2 and ISO 27001 reviews.
-* **As an HR Operations Specialist**, I want to simulate employee hiring and termination hooks, so that I can test automated account creation across Google Workspace, Slack, and GitHub.
+- **As an IT Administrator**, I want to receive instant confirmation modals when revoking access, so that I do not accidentally delete employee accounts across production systems.
+- **As an Information Security Officer**, I want to view orphaned and dormant account alerts in a centralized dashboard, so that I can eliminate unauthorized access points before an audit.
+- **As a Compliance Auditor**, I want to export real-time webhook logs to CSV format, so that I have tangible evidence of timely access removal for SOC 2 and ISO 27001 reviews.
+- **As an HR Operations Specialist**, I want to simulate employee hiring and termination hooks, so that I can test automated account creation across Google Workspace, Slack, and GitHub.
+
+---
+
+## 🎯 Jira Scrum Execution & Release Governance (`v1.0.0`)
+
+Executed end-to-end Agile delivery in Jira across **2 Sprints (`100%` velocity, `26 / 26` story points)** using a 5-column workflow (`To Do` → `Ready for Dev` → `In Progress` → `In QA / UAT` → `Done`) with formal BA Definition of Ready (DoR) and UAT Sign-Off stage gates.
+
+- **[Jira Agile Execution, RTM & Gherkin BDD Specs](02_Project_Management/JIRA_AGILE_EXECUTION.md)**
+- **[v1.0.0 Release Notes](RELEASE_NOTES.md)**
+
+![Jira Active Sprint Board](02_Project_Management/images/03-jira-active-sprint-board.png)
+![Jira v1.0.0 Release](02_Project_Management/images/04-jira-v1-release.png)
 
 ---
 
